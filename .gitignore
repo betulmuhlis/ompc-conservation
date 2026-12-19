@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# MAFFT is not vendored: download it from mafft.cbrc.jp
+tools/
+
+# Python noise
+__pycache__/
+*.pyc
+
+# OS noise
+.DS_Store
+Thumbs.db
